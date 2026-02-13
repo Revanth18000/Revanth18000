@@ -3,7 +3,7 @@
 
 
 
-- 🔭 I’m currently working on **Ardiuno based projects and c++**
+- 🔭 I’m currently working on **Ardiuno based projects , c++ and verilog **
 
 - 🌱 I’m currently learning **c++ , Ardiuno , microcontrollers , python , c**
 
