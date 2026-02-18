@@ -3,9 +3,9 @@
 
 
 
-- 🔭 I’m currently working on **Ardiuno based projects , c++ and verilog **
+- 🔭 I’m currently working on **Ardiuno based projects  and improving problem solving skills**
 
-- 🌱 I’m currently learning **c++ , Ardiuno , microcontrollers , python , c**
+- 🌱 I’m currently learning **c++ , Ardiuno , microcontrollers , python ,  c++ and verilog **
 
 - 👯 I’m looking to collaborate on **various project , internships**
 - <h2 align="left"> .</h2>
