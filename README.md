@@ -80,3 +80,16 @@
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=revanth18000" alt="revanth18000" /></a> </p>
 
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+
+
+## 📁 Featured Projects
+
+The following repositories contain project documentation, reference firmware, hardware notes, bill of materials, testing/calibration guides, and system flowcharts.
+
+- [Alcohol Detection & Automatic Engine Locking System](./tree/main/Projects/Alcohol-Detection-Engine-Lock) — alcohol-sensor threshold detection, relay-based demo lock and alert.
+- [Smart Energy Meter Using 8051](./tree/main/Projects/Smart-Energy-Meter-8051) — AT89S52, ACS712, ADC0804 and 16×2 LCD current-monitoring prototype.
+- [IR Remote Controlled Device Using 8051](./tree/main/Projects/IR-Remote-Controlled-Device-8051) — TSOP1738 receiver, NEC-style command decoding and relay-driver control.
+
+[View all project folders](./tree/main/Projects)
+
+> **Note:** Some exact circuit details and original source files were not included in the CV. Where necessary, folders clearly label reference pin mappings and starter firmware assumptions. Please validate against the original hardware before treating those reference files as the exact build.
